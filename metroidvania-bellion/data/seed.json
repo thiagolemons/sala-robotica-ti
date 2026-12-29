@@ -1,0 +1,212 @@
+{
+ "questions": [
+  {
+   "id": "q01",
+   "text": "Quão punitivo deve ser o primeiro chefão, A Primeira Memória?",
+   "options": [
+    "Do jeito que está: punitivo, mas justo, com avisos claros",
+    "Um pouco mais curto e perdoador (menos vida do chefe)",
+    "Mais difícil ainda: fase 2 com ataques encadeados",
+    "Quero ajustar os números eu mesmo depois do teste"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 1,
+   "createdAt": 1
+  },
+  {
+   "id": "q02",
+   "text": "Qual a sensação de movimento que você quer no Bellion?",
+   "options": [
+    "Equilibrada, como está (andar, correr, pulo firme)",
+    "Mais pesada e deliberada, estilo Blasphemous",
+    "Mais ágil e solta, como um monge treinado",
+    "Pulo mais alto e dash mais longo"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 2,
+   "createdAt": 2
+  },
+  {
+   "id": "q03",
+   "text": "Como deve ser o combo de ataque?",
+   "options": [
+    "4 golpes e o final com as garras, como está",
+    "Combo mais longo (6 golpes) antes das garras",
+    "Combo curto (3 golpes) e garras mais fortes",
+    "Dois combos diferentes: um rápido e um pesado"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 3,
+   "createdAt": 3
+  },
+  {
+   "id": "q04",
+   "text": "O dash astral deve funcionar de que jeito?",
+   "options": [
+    "Curto e rápido, com invulnerabilidade, como está",
+    "Mais longo, que atravessa inimigos",
+    "Com carga: segurar para ir mais longe",
+    "Dash duplo no ar depois de uma relíquia"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 4,
+   "createdAt": 4
+  },
+  {
+   "id": "q05",
+   "text": "Como a cura deve funcionar além dos altares?",
+   "options": [
+    "Só nos altares (meditar), como no prompt",
+    "Um número limitado de curas em combate (frascos de névoa)",
+    "Recuperar vida ao acertar golpes seguidos",
+    "Nenhuma cura extra, só altares, para ser mais cruel"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 5,
+   "createdAt": 5
+  },
+  {
+   "id": "q06",
+   "text": "O que acontece com a essência astral quando o Bellion morre?",
+   "options": [
+    "Perde 25% (como está agora)",
+    "Deixa uma sombra no local da morte para recuperar",
+    "Perde tudo",
+    "Não perde nada"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 6,
+   "createdAt": 6
+  },
+  {
+   "id": "q07",
+   "text": "Como devem aparecer os pensamentos do Bellion (narração)?",
+   "options": [
+    "Texto na parte de baixo da tela, como está",
+    "Mais curtos e mais frequentes",
+    "Mais longos, com tom poético",
+    "Só nos momentos importantes"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 7,
+   "createdAt": 7
+  },
+  {
+   "id": "q08",
+   "text": "Qual deve ser a próxima área depois da Cidade Morta?",
+   "options": [
+    "Catedral Submersa (água, vitrais e sinos afundados)",
+    "Mosteiro em Chamas (o lugar onde ele treinou)",
+    "Cemitério Nevado (cinzas e neve)",
+    "Outra ideia"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 8,
+   "createdAt": 8
+  },
+  {
+   "id": "q09",
+   "text": "Como deve ser o segundo chefão?",
+   "options": [
+    "Grande e lento, de poder bruto",
+    "Um duelista rápido, de espada ou foice",
+    "Uma dupla de inimigos ao mesmo tempo",
+    "Outro fantasma ligado às memórias do Bellion"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 9,
+   "createdAt": 9
+  },
+  {
+   "id": "q10",
+   "text": "O visual geral deve ficar mais...",
+   "options": [
+    "Do jeito que está: pedra cinza, dourado apagado e verde espiritual",
+    "Mais escuro e contrastado, com menos cor",
+    "Mais vitrais e luz colorida",
+    "Mais névoa e profundidade"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 10,
+   "createdAt": 10
+  },
+  {
+   "id": "q11",
+   "text": "Como devem funcionar as relíquias equipáveis?",
+   "options": [
+    "Passivas simples, 2 espaços (como está)",
+    "Mais espaços, mas com custo",
+    "Com combinações especiais entre elas",
+    "Só efeitos grandes e raros"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 11,
+   "createdAt": 11
+  },
+  {
+   "id": "q12",
+   "text": "O mapa deve ter mais ajuda?",
+   "options": [
+    "Clássico Metroid, só revela salas visitadas (como está)",
+    "Com marcadores de altares e itens vistos",
+    "Com anotações que eu mesmo coloco",
+    "Com dicas de portas ainda trancadas"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 12,
+   "createdAt": 12
+  },
+  {
+   "id": "q13",
+   "text": "Como deve ser a música ao longo do jogo?",
+   "options": [
+    "Coral gregoriano constante e sombrio (como está)",
+    "Mais silêncio e som ambiente entre as lutas",
+    "Coral que muda de intensidade conforme o perigo",
+    "Um tema próprio para cada área"
+   ],
+   "source": "criacao",
+   "status": "aberta",
+   "choice": "",
+   "idea": "",
+   "order": 13,
+   "createdAt": 13
+  }
+ ]
+}
